@@ -1,0 +1,1 @@
+import{t as a}from"./chunk-Bs-hko2y.js";var e=[{path:a.reconciliation,loadComponent:()=>import(`./chunk-CLfyf6WQ.js`).then(o=>o.ReconciliationPage)},{path:a.maintenance,loadComponent:()=>import(`./chunk-DMOkMIlF.js`).then(o=>o.MaintenancePage)}];export{e as ADMIN_ROUTES};

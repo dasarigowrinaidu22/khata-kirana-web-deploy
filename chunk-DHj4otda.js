@@ -1,0 +1,1 @@
+function e(n){if(n==null)return null;let u=Number(n);return Number.isInteger(u)?u:null}export{e as t};

@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-B4yxQLEa.js`).then(o=>o.InventoryPage)}];export{t as INVENTORY_ROUTES};

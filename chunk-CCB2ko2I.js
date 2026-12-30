@@ -1,0 +1,1 @@
+var e=new Set([`ADMIN`,`MANAGER`]);function r(n){return n.includes(`ADMIN`)}function s(n){return r(n)}function t(n){return n.some(o=>e.has(o))}function a(n,o){return n||!t(o)}export{t as i,r as n,s as r,a as t};

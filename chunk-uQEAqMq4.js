@@ -1,0 +1,1 @@
+var O={lat:17.385044,lng:78.486671};export{O as t};

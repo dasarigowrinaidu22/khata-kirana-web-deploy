@@ -1,1 +1,0 @@
-import{t as a}from"./chunk-Bs-hko2y.js";var e=[{path:``,loadComponent:()=>import(`./chunk-DbRhOhEo.js`).then(t=>t.PricingPage)},{path:`${a.pricingSet}/:storeId/:productId/:variantId`,loadComponent:()=>import(`./chunk-v0zMd0lq.js`).then(t=>t.PricingSetPage)}];export{e as PRICING_ROUTES};

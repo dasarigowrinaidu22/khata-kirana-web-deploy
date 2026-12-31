@@ -1,0 +1,1 @@
+var o=/* @__PURE__ */ new Set([`ADMIN`,`MANAGER`]);var r=[`STORE_STAFF`,`DELIVERY_AGENT`];function s(n){return n.some(e=>r.includes(e))}function t(n){return n.includes(`ADMIN`)}function i(n){return t(n)}function a(n){return n.some(e=>o.has(e))}function l(n,e){return n||!a(e)}export{s as a,r as i,i as n,t as o,l as r,a as t};

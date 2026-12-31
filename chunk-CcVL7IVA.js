@@ -1,0 +1,1 @@
+function t(e){return[e.firstName,e.lastName].filter(Boolean).join(` `)||`—`}export{t};

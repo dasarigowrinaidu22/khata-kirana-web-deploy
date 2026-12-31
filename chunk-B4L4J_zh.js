@@ -1,0 +1,1 @@
+function i(a,d){let n=new Map(a.map(o=>[o.id,o])),t=[],r=/* @__PURE__ */ new Set,e=n.get(d);for(;e&&!r.has(e.id);)r.add(e.id),t.unshift(e.name),e=e.parentId==null?void 0:n.get(e.parentId);return t.join(` / `)}export{i as t};

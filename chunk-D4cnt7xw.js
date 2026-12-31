@@ -1,1 +1,0 @@
-var t=/[\u0000-\u001F\u007F-\u009F]/;function o(e){if(t.test(e))return{error:`Store search cannot include a tab, line break, or other control character.`};let r=e.trim();return r?[...r].length>150?{error:`Store search can be at most 150 characters.`}:{q:r,error:null}:{error:null}}export{o as t};

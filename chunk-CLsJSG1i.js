@@ -1,1 +1,0 @@
-var n=[`ADMIN`,`MANAGER`];function t(e){return e.some(r=>n.includes(r))}function i(e){return e.includes(`ADMIN`)?`ADMIN`:e.includes(`MANAGER`)?`MANAGER`:null}function o(e){return n.filter(r=>e.includes(r))}function a(e,r){return r.some(s=>e.includes(s))}export{t as i,i as n,o as r,a as t};

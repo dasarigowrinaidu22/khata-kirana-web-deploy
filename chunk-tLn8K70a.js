@@ -1,0 +1,1 @@
+var e=[{path:``,loadComponent:()=>import(`./chunk-Bo0v4G6x.js`).then(t=>t.OrdersListPage),children:[{path:``,pathMatch:`full`,children:[]},{path:`:publicId`,loadComponent:()=>import(`./chunk-W3QrlUXC.js`).then(t=>t.OrderDetailPage)}]}];export{e as ORDERS_ROUTES};

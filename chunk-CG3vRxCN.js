@@ -1,0 +1,1 @@
+import{i as Q1}from"./chunk-B85g0DKt.js";import{$n as zu}from"./main-2VWS3LKA.js";function l(i){zu(()=>{let t=Q1(i());t!==i()&&i.set(t)})}export{l as t};

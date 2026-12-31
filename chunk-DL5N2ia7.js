@@ -1,1 +1,0 @@
-import{mn as de,ot as G}from"./main-ZAZUQ4XW.js";var r=class e{made=new de;priced=new de;note=null;static ɵfac=function(o){return new(o||e)};static ɵprov=G({token:e,factory:e.ɵfac,providedIn:`root`})};export{r as t};

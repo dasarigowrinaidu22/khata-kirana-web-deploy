@@ -1,1 +1,0 @@
-var i={KG:`kg`,G:`g`,L:`L`,ML:`ml`,PC:`pc`};function e({packQuantity:n,unitOfMeasure:t,packaging:r}){return`${n} ${i[t]??t} ${r.toLowerCase()}`}export{e as t};

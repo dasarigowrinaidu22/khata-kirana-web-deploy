@@ -1,0 +1,1 @@
+var e=[{path:``,loadComponent:()=>import(`./chunk-C-C3yF9t.js`).then(t=>t.PaymentsPage),children:[{path:``,pathMatch:`full`,children:[]},{path:`:paymentId`,loadComponent:()=>import(`./chunk-DH_Cbh6Z.js`).then(t=>t.PaymentPage)}]}];export{e as PAYMENTS_ROUTES};

@@ -1,0 +1,1 @@
+import{jn as fe,ut as G}from"./main-XAEUSGRY.js";var r=class t{made=new fe;priced=new fe;stocked=new fe;note=null;static ɵfac=function(o){return new(o||t)};static ɵprov=G({token:t,factory:t.ɵfac,providedIn:`root`})};export{r as t};

@@ -1,0 +1,1 @@
+import{Bn as m$1,En as ce,Gt as Sr,Pn as ie,yn as _v}from"./main-XAEUSGRY.js";function m(){let c=m$1(Sr),s=m$1(ce),i=m$1(ie);return f=>{i.destroyed||_v(()=>c.nativeElement.querySelector(f)?.focus(),{injector:s})}}export{m as t};

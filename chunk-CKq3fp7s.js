@@ -1,0 +1,1 @@
+import{Bn as m,Pn as ie,Xt as Uo}from"./main-XAEUSGRY.js";function g(i){let e=globalThis.matchMedia?.(i),n=Uo(!!e?.matches),t=()=>n.set(!!e?.matches);return e?.addEventListener?.(`change`,t),m(ie).onDestroy(()=>e?.removeEventListener?.(`change`,t)),n.asReadonly()}export{g as t};

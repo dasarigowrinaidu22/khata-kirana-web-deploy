@@ -1,0 +1,1 @@
+import{n as r}from"./chunk-DdjHNG9t.js";function a(t){return{url:t.images[0]?.url??null,amount:r(t)}}function m({variants:t}){let r=[...t].sort((o,l)=>Number(l.enabled)-Number(o.enabled)),n=r.find(({images:o})=>o.length)??r[0];return n?a(n):{url:null,amount:``}}export{m as n,a as t};

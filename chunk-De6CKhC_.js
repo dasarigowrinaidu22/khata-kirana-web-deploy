@@ -1,1 +1,0 @@
-import{Mn as mv,Rn as pe,dn as ae,jn as m$1,jt as Nr}from"./main-2VWS3LKA.js";function m(){let c=m$1(Nr),s=m$1(pe),i=m$1(ae);return f=>{i.destroyed||mv(()=>c.nativeElement.querySelector(f)?.focus(),{injector:s})}}export{m as t};
